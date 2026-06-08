@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <title>Home Design Renovation Inc.</title>
+    <!--Main Header with Background-->
+    <style>
+        body {
+            background-color: #E5E5E5;
+        }
+       .hero-bg {
+        background-image: url('assets/office.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-color: #343a40;
+        min-height: 60vh;
+        position: relative;
+        }   
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: rgba(0,0,0,0.4);
+        }
+        .floating-bar {
+            margin-top: -3.5rem;
+            position: relative;
+            z-index: 10;
+        }
+        .image-box {
+            width: 340px; 
+            height: 340px; 
+            object-fit: cover; 
+            background-color: #dee2e6;
+        }
+        @media (max-width: 768px) {
+            .image-box {
+                width: 280px;
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <header class="hero-bg d-flex flex-column pt-4 px-4 px-md-5">
+        <div class="hero-overlay"></div>
+        <!--Navbar-->
+        <nav class="position-relative z-1 d-flex justify-content-between align-items-center text-white w-100 mt-2">
+            <div class="fw-semibold fs-5 tracking-wide">Home Design Renovation Inc.</div>
+            <div class="d-flex gap-4 fw-medium" style="font-size: 14px;">
+                <a href="#about" class="text-white text-decoration-none opacity-75">About</a>
+                <a href="#contact" class="text-white text-decoration-none opacity-75">Contact</a>
+            </div>
+        </nav>
+
+        <div class="position-relative z-1 mt-auto mb-5 pb-5">
+            <h1 class="text-white fw-bold text-uppercase" style="font-size: clamp(3rem, 5vw, 4.5rem); letter-spacing: -1px; line-height: 1.1;">
+                Think. Design.<br>Create.
+            </h1>
+        </div>
+    </header>
+
+    <!--Icons-->
+    <div class="container floating-bar">
+        <div class="bg-white shadow rounded d-flex flex-wrap justify-content-around align-items-center py-4 px-4 mx-auto" style="max-width: 850px;">
+            
+            <div class="text-center px-2">
+                <img src="assets/software-tools-logo-wrench.svg" alt="Quick Fix" class="d-block mx-auto mb-2" style="width: 32px; height: 32px; background-color: #FFFFFF;">
+                <span class="fw-bold" style="font-size: 14px;">Quick Fix</span>
+            </div>
+
+            <div class="text-center px-2">
+                <img src="assets/office-alternatives-office.svg" alt="Office" class="d-block mx-auto mb-2" style="width: 32px; height: 32px; background-color: #FFFFFF;">
+                <span class="fw-bold" style="font-size: 14px;">Office</span>
+            </div>
+
+            <div class="text-center px-2">
+                <img src="assets/house-vector-collection-house.svg" alt="Home" class="d-block mx-auto mb-2" style="width: 32px; height: 32px; background-color: #FFFFFF;">
+                <span class="fw-bold" style="font-size: 14px;">Home</span>
+            </div>
+
+            <div class="text-center px-2">
+                <img src="assets/e-commerce-brands-store-hours.svg" alt="Commercial" class="d-block mx-auto mb-2" style="width: 32px; height: 32px; background-color: #FFFFFF;">
+                <span class="fw-bold" style="font-size: 14px;">Commercial</span>
+            </div>
+
+        </div>
+    </div>
+   
+    <main class="flex-grow-1 pt-5 mt-4 pb-5">
+        <div class="container" style="max-width: 960px;">
+             <!--Body of Site (1st Half)-->
+            <div id="about" class="row align-items-center mb-5 pb-5 gy-4">
+                <div class="col-md-6 d-flex justify-content-center justify-content-md-start">
+                    <img src="assets/renovation.jpg" alt="What We Do" class="image-box rounded shadow-sm text-muted d-flex align-items-center justify-content-center fw-bold border">
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="mx-auto mx-md-0" style="max-width: 400px;">
+                        <h2 class="fw-bold text-uppercase mb-3" style="font-size: 34px; letter-spacing: -0.5px;">What We Do</h2>
+                        <p style="color: #696969; font-size: 15px; line-height: 1.6;">
+                            Whether its a full-scale home renovation or an office upgrade, We got you covered! 
+                            Since 2000 we have been operating across the GTA and have been the definitive choice 
+                            for all interior design, renovation and repair services. From home, office to 
+                            even your commercial business. Call or email now and book a free consultation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+             <!--Body of Site (2nd Half)-->
+            <div class="row align-items-center mb-5 pb-4 gy-4 flex-column-reverse flex-md-row">
+                <div class="col-md-6 order-2 order-md-1">
+                    <div class="mx-auto mx-md-0" style="max-width: 400px;">
+                        <h2 class="fw-bold text-uppercase mb-3 lh-sm" style="font-size: 34px; letter-spacing: -0.5px;">Need Help ?<br>Call Now</h2>
+                        <p style="color: #696969; font-size: 15px; line-height: 1.6;">
+                            Got an unexpected problem? Don’t let that small problem turn into a big issue. 
+                            From faulty pipes to broken walls, we are ready to help no matter the size 
+                            of the project. We make sure to help as fast as possible with our 
+                            24-48 hour response time.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 d-flex justify-content-center justify-content-md-end order-1 order-md-2">
+                    <img src="assets/quickFix.jpg" alt="Need Help" class="image-box rounded shadow-sm text-muted d-flex align-items-center justify-content-center fw-bold border">
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer id="contact" class="text-white py-5 mt-auto" style="background-color: #111111;">
+        <div class="container" style="max-width: 1140px;">
+            <div class="row gy-4 justify-content-between px-2">
+                 <!--Footer With Contact Info-->
+                <div class="col-md-6">
+                    <h3 class="fw-semibold mb-4" style="font-size: 22px;">Contact Us</h3>
+                    <div class="d-flex flex-column gap-3 text-light" style="font-size: 14px;">
+                        <div class="d-flex align-items-center gap-3">
+                            <img src="assets/email-email-marketing.svg" alt="Email" style="width: 20px; height: 20px;">
+                            <a href="mailto:homedesignbusiness@gmail.com" class="text-light text-decoration-none">
+                                homedesignbusiness@gmail.com
+                            </a>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <img src="assets/the-art-of-conversation-call.svg" alt="Phone" style="width: 20px; height: 20px;">
+                            <a href="tel:6435617218" class="text-light text-decoration-none">
+                                643-561-7218 
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 text-md-end">
+                    <h2 class="fw-semibold m-0" style="font-size: 22px;">Home Design</h2>
+                    <h2 class="fw-semibold m-0" style="font-size: 22px;">Renovation Inc.</h2>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+</body>
+</html>
